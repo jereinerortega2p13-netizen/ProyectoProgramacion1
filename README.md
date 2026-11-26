@@ -16,3 +16,6 @@
         6. Organizar el programa mediante funciones y procedimientos.
         7. Probar el programa con diferentes tados de entrada.
 */
+
+
+// "Las filas representan a los medicos y las columnas representan las areas.
