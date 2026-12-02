@@ -4,8 +4,7 @@
         1. Usar Matrices.
         2. Aplicar operaciones y propiedades matriciales.
         2. Usar funciones y procedimientos para organizar el codigo.
-
-
+        
     INDICACIONES:
 
         1. Declarar y utilizar una matriz para representar la informacion del problema.
